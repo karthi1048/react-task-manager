@@ -1,0 +1,44 @@
+.add-task-btn {
+    background-color: aquamarine;
+    color: black;
+}
+
+.add-task-input {
+    background-color: cornsilk;
+    padding: 1rem;
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
+.add-task-action {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li{
+    background-color: burlywood;
+    color: black;
+    margin-top: 10px;
+    padding: 1rem;
+    border: 0.5rem solid gray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.task-list .completed{
+    text-decoration: line-through;
+}
+
+.task-list .delete {
+    background-color: red;
+    color: white;
+    padding: 0px 10px;
+    cursor: pointer;
+}
